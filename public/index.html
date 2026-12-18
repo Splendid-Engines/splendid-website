@@ -48,7 +48,8 @@
         </li>
         <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
         <li class="nav-item"><a class="nav-link" href="/writing/">Writing</a></li>
-        <li class="nav-item ms-lg-3"><a class="btn-se-primary" href="/contact/">Book a call</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn-se-outline nav-cta" href="/expert-application/">Become an expert</a></li>
+        <li class="nav-item ms-lg-2 nav-cta-gap"><a class="btn-se-primary" href="/contact/">Book a call</a></li>
       </ul>
     </div>
   </div>
@@ -56,16 +57,34 @@
 
 <main>
 
-  <!-- HERO (Lagoon — Hybrid above-the-fold dark) -->
-  <section class="hero bg-lagoon text-center">
-    <div class="container container-narrow">
-      <span class="eyebrow">Splendid Engines</span>
-      <h1 class="hero-headline">
-        Build pipeline through <span class="accent-dark">trust</span>, not noise.
-      </h1>
-      <p class="hero-body">
-        A relationship-driven GTM partner for B2B revenue leaders. We help sales teams turn LinkedIn into a meeting engine, and marketing teams turn trusted voices into demand. Pick your path.
-      </p>
+  <!-- HERO (white, two columns: copy left, market map right; map drawn by /assets/js/hero-map.js) -->
+  <section class="hero-map">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <div class="hero-map-copy">
+            <span class="eyebrow">For B2B sales and revenue leaders</span>
+            <h1>Grow from the people your buyers already <span class="hl-u">trust</span>.</h1>
+            <p class="hero-map-body">Your buyers tune out vendors and listen to a few peers. We map your market, co-create with the voices it follows, and bring the buyers who engage to your calendar.</p>
+            <div class="hero-map-cta">
+              <a class="btn-se-primary" href="/contact/">Free Market Map &rarr;</a>
+              <a class="hero-map-link" href="/case-study/">See how it works &rarr;</a>
+            </div>
+            <div class="outcomes">
+              <div class="o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><h2>Trust and credibility</h2><p>The right names beside yours.</p></div>
+              <div class="o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg><h2>Qualified relationships</h2><p>Real relationships with people who can buy.</p></div>
+              <div class="o"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg><h2>Attributable revenue</h2><p>Revenue you can trace to a source.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="market-map" id="market-map" role="img" aria-label="A map of a market: accounts linked to five trusted experts, with engaged buyers highlighted">
+            <svg viewBox="0 0 600 552" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <div class="mm-chip c1"><b>1,700+ buyers</b>mapped in your market</div>
+            <div class="mm-chip c2"><b>The few they follow</b>on your side</div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -223,6 +242,7 @@
 
 <script src="/assets/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/nav.js" defer></script>
+<script src="/assets/js/hero-map.js" defer></script>
 
 <!-- Clay web-intent tracking (Claydar). Canonical copy: /_includes/analytics.html. Keep on every page. -->
 <script src="https://static.claydar.com/init.v1.js?id=cWRsely5TB"></script>
