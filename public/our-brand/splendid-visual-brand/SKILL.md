@@ -56,18 +56,14 @@ From the April 2026 Production Brand Guide. All colors stay exactly as specified
 | Ash Warm | `#F4ECDF` | Warm light background. "Who we help" and similar editorial sections. |
 
 ### Fonts
-From the Production Brand Guide:
-- **Display / Heading**: Hanley Pro Slim Bold, +25 to +40 tracking, uppercase, line-height 1.0–1.05
-- **Eyebrow / kicker**: Hanley Pro Slim Bold, +120 to +180 tracking, 13px web / 11–13pt deck, uppercase, Poppy color
-- **Body**: Brandon Grotesque Regular, 17–18px web / 18–22pt deck / 11–12pt print, line-height 1.55–1.65 web, 1.4–1.5 deck
-- **Special-occasion**: Hanley Monoline cut for rare hand-drawn moments (signature line, single pull quote, footer signoff). Not a heading face.
+One family, the one our decks use (Evan, Dec 2026; it replaced the Mulish 800 / Big Shoulders display face, which read poorly):
+- **Display / Heading**: Mulish 800, sentence case, -2% to -3% tracking, line-height 1.05 to 1.12. Never uppercase.
+- **Eyebrow / kicker**: Mulish 800, uppercase, +120 to +180 tracking, 13px web / 11 to 13pt deck, Poppy color.
+- **Labels (nav, buttons, bylines)**: Mulish 700 to 800, uppercase, +60 to +80 tracking.
+- **Body**: Mulish 400 to 500, 17 to 18px web / 18 to 22pt deck / 11 to 12pt print, line-height 1.55 to 1.65 web, 1.4 to 1.5 deck.
+- **Special-occasion**: Caveat for rare hand-drawn moments (signature line, single pull quote, footer signoff). Not a heading face.
 
-Both faces are commercial licenses. When rendering in environments without licensed access (mockups, web previews, internal artifacts), use these substitutes and call out the substitution explicitly:
-- Hanley Pro -> Big Shoulders Display (Google Fonts)
-- Brandon Grotesque -> Mulish (Google Fonts)
-- Hanley Monoline / script accents -> Caveat (Google Fonts)
-
-The substitutes are for layout-and-spacing review only. Production assets must use the licensed fonts.
+All three are free Google Fonts, so the web, decks and previews use the same files. No substitutes.
 
 ### Tagline
 "Nice day, isn't it?" — with the question mark. It is a question.
@@ -115,7 +111,7 @@ The proof-numbers band on the homepage is always:
 ### The default is light
 
 Every slide defaults to Snow. Lagoon (dark) is reserved for **hard-truth slides only**:
-- **Proof slides** — one big number (Hanley 120–180pt) on Lagoon. Centered. No body copy.
+- **Proof slides** — one big number (Mulish 800 120–180pt) on Lagoon. Centered. No body copy.
 - **Diagnostic slides** — the hard truth about the buyer's situation. Eyebrow + headline + short body, on Lagoon.
 - **Testimonial slides** — client quote on Lagoon, headshot above the quote (not beside), attribution as eyebrow underneath.
 
@@ -143,14 +139,14 @@ Deck typography must work at distance — laptop on a conference table, projecte
 
 | Role | Font | Size | Use |
 |---|---|---|---|
-| Slide title (H1) | Hanley Slim Bold, +25 | 40–48pt | The single dominant line on most slides. Uppercase. |
-| Cover title | Hanley Slim Bold, +25 | 60–72pt | Cover slide only. Larger than any content slide. |
-| Subhead (H2) | Hanley Slim Bold, +25 | 28–32pt | Secondary line on titles that need two-tier hierarchy. |
-| Eyebrow / section marker | Hanley Slim Bold, +180 | 11–13pt | Poppy color. Above every slide title. |
-| Body copy | Brandon Grotesque Regular | 18–22pt | Minimum 18pt. Never smaller. Line-height 1.4–1.5. |
-| Big stat number | Hanley Slim Bold | 120–180pt | The hero number on proof slides. Bigger than feels comfortable. |
-| Caption / footnote | Brandon Grotesque Regular | 12–14pt | True footnotes only. Never primary body content. |
-| Footer / page number | Hanley Slim Bold, +120 | 9–10pt | Logo lockup left, page number right. |
+| Slide title (H1) | Mulish 800, -2% | 40–48pt | The single dominant line on most slides. Sentence case. |
+| Cover title | Mulish 800, -2% | 60–72pt | Cover slide only. Larger than any content slide. |
+| Subhead (H2) | Mulish 800, -2% | 28–32pt | Secondary line on titles that need two-tier hierarchy. |
+| Eyebrow / section marker | Mulish 800, +180 | 11–13pt | Poppy color. Above every slide title. |
+| Body copy | Mulish Regular | 18–22pt | Minimum 18pt. Never smaller. Line-height 1.4–1.5. |
+| Big stat number | Mulish 800 | 120–180pt | The hero number on proof slides. Bigger than feels comfortable. |
+| Caption / footnote | Mulish Regular | 12–14pt | True footnotes only. Never primary body content. |
+| Footer / page number | Mulish 800, +120 | 9–10pt | Logo lockup left, page number right. |
 
 ### Deck-specific Daffodil ceilings
 
@@ -162,8 +158,8 @@ Configure these six layouts in the Slides master (`View -> Theme builder`). Ever
 
 | Layout | Surface | Use |
 |---|---|---|
-| Cover | Lagoon (sales) or Snow (report, pitch) | First slide. Deck title in Hanley 60–72pt. |
-| Section divider | Ash (or Lagoon for major chapter breaks) | "01 / Methodology" eyebrow + section name in Hanley 48pt. |
+| Cover | Lagoon (sales) or Snow (report, pitch) | First slide. Deck title in Mulish 800 60–72pt. |
+| Section divider | Ash (or Lagoon for major chapter breaks) | "01 / Methodology" eyebrow + section name in Mulish 800 48pt. |
 | Content (default) | Snow | Eyebrow + title (40–48pt) + body or 2-column grid. The workhorse layout. |
 | Proof slide | Lagoon | One big number (120–180pt) + label. Centered. No body copy. |
 | Testimonial | Lagoon | Eyebrow + quote (22–28pt) + attribution. Headshot above quote. |
@@ -171,7 +167,7 @@ Configure these six layouts in the Slides master (`View -> Theme builder`). Ever
 
 **Page setup:** 16:9 widescreen, 10in × 5.625in. Top and bottom margins 0.5in. Left and right margins 0.6in. Content area 8.8in × 4.625in. Footer reserve: bottom 0.4in for logo lockup and page number.
 
-**Footer lockup on every slide:** Logo bottom-left (0.4in from left, 0.25in from bottom, 0.3in tall). Page number bottom-right (0.4in from right, 0.3in from bottom, Hanley 9pt with +120 tracking, 55% opacity).
+**Footer lockup on every slide:** Logo bottom-left (0.4in from left, 0.25in from bottom, 0.3in tall). Page number bottom-right (0.4in from right, 0.3in from bottom, Mulish 800 9pt with +120 tracking, 55% opacity).
 
 ### One file, many decks
 
@@ -195,7 +191,7 @@ Decks have less room for imagery than the web. The hero illustration that anchor
 - Photo collages or moodboards as content slides
 - Animated GIFs or video (unless the deck is digital-only and motion does specific work)
 
-**The number is the asset.** If a slide needs to communicate "deal size," show the number itself in Hanley at 120–180pt on Lagoon. The number is the imagery. We don't decorate claims with stock illustrations of charts going up.
+**The number is the asset.** If a slide needs to communicate "deal size," show the number itself in Mulish 800 at 120–180pt on Lagoon. The number is the imagery. We don't decorate claims with stock illustrations of charts going up.
 
 ---
 
@@ -264,7 +260,7 @@ The icon system must extend into product UI when the Glide-to-Supabase migration
 ### What's in
 - **Animal totems with people**, in the hand-carved-stamp register. Wolf, elk, hawk, bear, ram, similar megafauna or apex-predator subjects. Always paired with a specific person — partner photo, client headshot, expert profile. Never floating on a section by itself as decoration.
 - **Editorial photography of the buyer's peer group**. People who could be on a CRO's leadership team. Mid-30s to mid-50s, business contexts, quiet portraits. Diverse but plausible. No lifestyle shoots, no jumping figures, no party shots.
-- **Numbers as imagery.** "50–60%" in Hanley at 96px on Lagoon is a stronger visual than any chart. Treat headline numbers as the visual feature of the section/slide they live on.
+- **Numbers as imagery.** "50–60%" in Mulish 800 at 96px on Lagoon is a stronger visual than any chart. Treat headline numbers as the visual feature of the section/slide they live on.
 - **The flagship hero illustration: a sociogram**. A hand-drawn network diagram showing buyer-side relationships of varying strength, with one buyer node highlighted. Same hand-carved-stamp register as the logo. This is the primary hero image for the website homepage and the sales deck cover slide. Brandon is the source — built in Canva or commissioned.
 
 ### What's out (retire list)
@@ -297,14 +293,14 @@ Examples: a sketched leaf flourish in negative space, the script "Nice day, isn'
 
 - **Generous whitespace.** Section padding minimum 80px top/bottom on the marketing site. Slide margins 0.5–0.6in on decks. Editorial publications and senior B2B firms both share one trait: they let the content breathe.
 - **Single-column dominant on long-form, two-column on landing.** Blog posts and case studies: single column, 65–70ch measure. Homepage and landing pages: hero is single column; supporting sections may split into 2 columns. Three columns is rare; never use a 3-column layout for headline-and-icon arrangements. Same rule on decks: 2 columns max.
-- **Eyebrows above headings, every time.** Hanley Slim Bold, +180 tracking, 13px web / 11–13pt deck, Poppy. "01 · Methodology." "Section 03." "What We Do." They orient the reader and give every section/slide a structural label.
-- **Quotes earn their own surface.** Client testimonials get their own section/slide, on Lagoon or Ash, with the quote at 22–28px Brandon Grotesque, attribution in Hanley eyebrow style underneath. Headshot above the quote, not beside it.
+- **Eyebrows above headings, every time.** Mulish 800, +180 tracking, 13px web / 11–13pt deck, Poppy. "01 · Methodology." "Section 03." "What We Do." They orient the reader and give every section/slide a structural label.
+- **Quotes earn their own surface.** Client testimonials get their own section/slide, on Lagoon or Ash, with the quote at 22–28px Mulish, attribution in Mulish 800 eyebrow style underneath. Headshot above the quote, not beside it.
 - **Numbers get full-bleed treatment.** Stats are the visual feature of the section/slide they live in. Centered within columns, not left-aligned. No accompanying illustration.
 
-### The Hanley + Brandon hierarchy
-- **Never set body copy in Hanley.** Hanley is display only.
+### The heading + body hierarchy
+- **Never set body copy in Mulish 800.** Mulish 800 is display only.
 - **Never set headings in Brandon.** Brandon is body only.
-- **One display weight on screen at a time.** Don't stack three sizes of Hanley on a page/slide. One H1, one H2, one eyebrow.
+- **One display weight on screen at a time.** Don't stack three sizes of Mulish 800 on a page/slide. One H1, one H2, one eyebrow.
 - **Generous line-height on body**: 1.55–1.65 web, 1.4–1.5 deck. Every Splendid surface has more breathing room than the reader expects.
 
 ---
@@ -341,21 +337,21 @@ When asked to make X for Splendid, default to these patterns:
 - Final slide is a contact slide (names, emails, calendar link), not a CTA.
 
 ### Social imagery (LinkedIn, Twitter, etc.)
-- Lagoon background, white Hanley headline, Poppy or Daffodil accent on one word (Daffodil only if there's enough light surface around it; otherwise Poppy).
+- Lagoon background, white Mulish 800 headline, Poppy or Daffodil accent on one word (Daffodil only if there's enough light surface around it; otherwise Poppy).
 - The Splendid logo small in a corner.
 - One animal totem or sociogram element if the post needs visual weight; otherwise text-only is fine.
-- Body text in Brandon Grotesque, 18–20px, white on Lagoon.
+- Body text in Mulish, 18–20px, white on Lagoon.
 - Avoid: emoji, gradients, photographic backgrounds, multi-color treatments.
 
 ### One-page document (PDF, printable)
-- Snow background, Lagoon body text, Hanley headlines.
+- Snow background, Lagoon body text, Mulish 800 headlines.
 - Eyebrow above every section.
 - Daffodil highlighter on one or two key words across the whole document.
 - Footer with logo and "Nice day, isn't it?" tagline.
 
 ### Email design
 - Light background (Snow), Lagoon body text.
-- Hanley headlines, Brandon body.
+- Mulish 800 headlines, Mulish body.
 - Single Poppy CTA button.
 - No animal illustrations in email; keep it clean.
 - Logo in header, small.
@@ -363,7 +359,7 @@ When asked to make X for Splendid, default to these patterns:
 ### Product UI (when this becomes relevant)
 - Light backgrounds dominant; reserve Lagoon for navigation surfaces and modal headers.
 - Iconography per §6. Lagoon or Poppy stroke. Never Daffodil.
-- Same Hanley + Brandon font pairing.
+- Same Mulish heading and body pairing.
 - Daffodil reserved for highlight states (selected row, active filter), not a primary action color.
 - Poppy is the only primary action color.
 
@@ -379,7 +375,7 @@ Concrete elements that are out of the system. If you're tempted to reach for any
 3. The "Are you ready" sketches (money-roll, typewriter, dancing-people)
 4. The footer rabbit illustration
 5. The torn-paper/frayed-edge backing on partner photos
-6. Default HubSpot system fonts (Roboto-ish) in place of the Hanley + Brandon spec
+6. Default HubSpot system fonts (Roboto-ish) in place of the Mulish 800 + Brandon spec
 7. "Follow us on Facebook" link going to LinkedIn (rename to "Connect on LinkedIn")
 8. Decorative hand-drawn dividers between sections
 9. Maté green as a primary content background

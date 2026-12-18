@@ -26,7 +26,7 @@
   margin-bottom: 0.6rem;
 }
 .vpb-step-count {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -82,7 +82,7 @@
 .vpb-field:last-child { margin-bottom: 0; }
 .vpb-label {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -156,10 +156,10 @@
 }
 .vpb-option-title {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  text-transform: none;
+  letter-spacing: 0;
   font-size: 0.95rem;
   margin-bottom: 0.15rem;
 }
@@ -259,7 +259,7 @@
   margin-bottom: 0.5rem;
 }
 .vpb-slider-value {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 800;
   font-size: 1.05rem;
   color: var(--lagoon);
@@ -314,7 +314,7 @@
 }
 .vpb-preview-stat .vpb-ps-label {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -403,7 +403,7 @@
 }
 .vpb-optional-tag {
   display: inline-block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -426,7 +426,7 @@
   background: var(--ash);
 }
 .vpb-btn {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -551,7 +551,7 @@
   border-radius: 999px;
   background: var(--ash);
   border: 1px solid var(--line);
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -583,7 +583,7 @@
 }
 .vpb-points > div { display: block; }
 .vpb-points dt {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -705,10 +705,10 @@ body.vpb-wizard-open .site-footer { display: none; }
 .vpb-takeover-title {
   flex: 1;
   text-align: center;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  text-transform: none;
+  letter-spacing: 0;
   font-size: 0.95rem;
   color: var(--lagoon);
 }
@@ -756,7 +756,7 @@ body.vpb-wizard-open .site-footer { display: none; }
 }
 .vpb-why-label {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -798,7 +798,7 @@ body.vpb-wizard-open .site-footer { display: none; }
 }
 .vpb-ex-label {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -890,7 +890,7 @@ body.vpb-wizard-open .site-footer { display: none; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
