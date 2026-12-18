@@ -2,9 +2,10 @@
   Splendid Engines custom styles.
   Bootstrap 5 handles layout primitives; this file holds the brand system.
 
-  Typography note: Big Shoulders Display, Mulish, and Caveat are the open
-  substitutes for Hanley Pro Slim Bold, Brandon Grotesque, and Hanley
-  Monoline. Swap to the licensed faces when the font files are in hand.
+  Typography note: headings use Mulish 800 in sentence case, the heading
+  face of our decks (Dec 2026; it replaced Big Shoulders Display, which read
+  poorly). Labels (eyebrows, nav, buttons) stay Mulish in small caps style.
+  Caveat is the script wink.
 */
 
 :root {
@@ -38,11 +39,11 @@ body {
 
 h1, h2, h3, h4, h5, h6,
 .display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
-  font-family: 'Big Shoulders Display', 'Mulish', system-ui, sans-serif;
+  font-family: 'Mulish', system-ui, sans-serif;
   font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;          /* +30 tracking */
-  line-height: 1.05;
+  text-transform: none;
+  letter-spacing: -0.02em;        /* deck headings: tight tracking */
+  line-height: 1.1;
   color: var(--lagoon);
   margin-bottom: 1rem;
 }
@@ -53,7 +54,7 @@ a:hover { color: var(--lagoon); }
 /* ---------- Eyebrow (the structural label above every heading) ---------- */
 .eyebrow {
   display: inline-block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-size: 0.8125rem;            /* 13px */
   font-weight: 700;
   letter-spacing: 0.18em;          /* +180 tracking */
@@ -81,7 +82,7 @@ a:hover { color: var(--lagoon); }
 .navbar.scrolled .navbar-brand img { height: 30px; width: 30px; transition: height .2s ease, width .2s ease; }
 .navbar-brand img { transition: height .2s ease, width .2s ease; }
 .navbar-brand {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -92,7 +93,7 @@ a:hover { color: var(--lagoon); }
 }
 .navbar-brand img { height: 36px; width: 36px; }
 .navbar .nav-link {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -118,7 +119,7 @@ a:hover { color: var(--lagoon); }
   min-width: 11rem;
 }
 .navbar .dropdown-item {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -147,7 +148,7 @@ a:hover { color: var(--lagoon); }
   background-color: var(--poppy);
   border: 2px solid var(--poppy);
   color: #fff;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -168,7 +169,7 @@ a:hover { color: var(--lagoon); }
   background-color: transparent;
   border: 2px solid currentColor;
   color: var(--lagoon);
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -215,11 +216,11 @@ a:hover { color: var(--lagoon); }
   padding: 6rem 0 5rem;
 }
 .hero-headline {
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
-  line-height: 1.0;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 1.05;
   margin-bottom: 1.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.025em;
+  text-transform: none;
+  letter-spacing: -0.03em;
 }
 .hero-body {
   font-family: 'Mulish', sans-serif;
@@ -311,7 +312,7 @@ a:hover { color: var(--lagoon); }
   width: 44px; height: 44px; border-radius: 999px; object-fit: cover; flex: 0 0 auto;
 }
 .article-byline-name {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -355,7 +356,7 @@ a.article-byline-name:hover { text-decoration: underline; }
 
 /* Drop cap on opening paragraph of an editorial section. Display-only. */
 .drop-cap::first-letter {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-size: 4.5rem;
   font-weight: 800;
   float: left;
@@ -404,7 +405,7 @@ hr.section-divider {
   padding: 1.5rem 0.5rem;
 }
 .stat .stat-number {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-size: clamp(3.5rem, 7vw, 5.5rem);
   font-weight: 800;
   line-height: 1;
@@ -453,7 +454,7 @@ hr.section-divider {
   margin-right: 0.875rem;
 }
 .testimonial-attr-name {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -501,7 +502,7 @@ hr.section-divider {
 }
 .site-footer .footer-nav a {
   display: inline-block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -562,7 +563,7 @@ hr.section-divider {
 .path-card h3 { color: var(--lagoon); }
 .path-card-cta {
   display: inline-block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   color: var(--poppy);
   text-transform: uppercase;
@@ -583,7 +584,7 @@ hr.section-divider {
   font-size: clamp(2rem, 3.5vw, 2.75rem);
   margin-top: 3rem;
   margin-bottom: 1.25rem;
-  letter-spacing: 0.03em;
+  letter-spacing: -0.02em;
 }
 .longform h3 {
   font-size: 1.5rem;
@@ -600,7 +601,7 @@ hr.section-divider {
   padding: 2.5rem 0;
 }
 .longform .stat-feature {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-size: clamp(5rem, 12vw, 9rem);
   font-weight: 800;
   line-height: 1;
@@ -709,7 +710,7 @@ hr.section-divider {
   margin: 0;
 }
 .parts-map a {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -792,7 +793,7 @@ hr.section-divider {
 }
 .ratio-icons .ratio-person.poppy { background-color: var(--poppy); }
 .ratio-icons .ratio-vs {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -844,7 +845,7 @@ hr.section-divider {
 .rank-list li.rank-1::before { background: rgba(219, 73, 55, 0.12); }
 .rank-list.is-visible li::before { width: var(--bar-width, 100%); }
 .rank-list li .rank-num {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 800;
   font-size: 2.25rem;
   line-height: 1;
@@ -869,7 +870,7 @@ hr.section-divider {
 /* Inline poppy note (small annotation) */
 .poppy-note {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -898,7 +899,7 @@ hr.section-divider {
 }
 .offer-card .offer-eyebrow .eyebrow { margin-bottom: 0; }
 .offer-card .offer-scarcity {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -956,7 +957,7 @@ hr.section-divider {
   font-size: 0.95rem;
 }
 .offer-card .offer-meta strong {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -1029,7 +1030,7 @@ hr.section-divider {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 800;
   font-size: 1rem;
   letter-spacing: 0.04em;
@@ -1119,7 +1120,7 @@ hr.section-divider {
   display: block;
 }
 .entry-with-image .entry-image-placeholder {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -1245,7 +1246,7 @@ hr.section-divider {
   border-radius: 999px;
   background: rgba(21, 48, 71, 0.82);
   color: #fff;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;

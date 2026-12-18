@@ -10,7 +10,7 @@
 
   Brand rules that apply to everything here (see our-brand SKILL §5-§8):
   - Data viz palette: Lagoon primary, Poppy + Lake as accents, Daffodil sparingly.
-  - Body in Mulish, display/labels in Big Shoulders Display (Hanley substitute).
+  - Body and headings in Mulish (headings 800, sentence case; labels in caps).
   - Reduced motion is always honored: no movement, final state shown immediately.
 
   Load order in an article: bootstrap.min.css -> custom.css -> modules.css.
@@ -24,10 +24,10 @@
   margin: 2.25rem 0;
 }
 .se-chart-title {
-  font-family: 'Big Shoulders Display', 'Mulish', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  text-transform: none;
+  letter-spacing: -0.01em;
   font-size: 1.05rem;
   color: var(--lagoon);
   margin-bottom: 0.85rem;
@@ -148,7 +148,7 @@
 .se-chart-table td:first-child { text-align: left; }
 .se-chart-table thead th {
   background: var(--ash);
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   font-size: 0.8rem;
@@ -209,7 +209,7 @@
 .bg-ash-warm .se-timeline-item > .se-timeline-marker { background: var(--ash); }
 .se-timeline-date {
   display: inline-block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -273,10 +273,10 @@
   margin: 2.25rem 0;
 }
 .se-matrix-title {
-  font-family: 'Big Shoulders Display', 'Mulish', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
+  text-transform: none;
+  letter-spacing: -0.01em;
   font-size: 1.05rem;
   color: var(--lagoon);
   margin-bottom: 0.85rem;
@@ -291,7 +291,7 @@
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   align-self: center;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.14em;
@@ -306,7 +306,7 @@
 }
 .se-matrix-colhead,
 .se-matrix-rowhead {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -347,7 +347,7 @@
   color: var(--lagoon);
 }
 .se-matrix-cell-tag {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -356,7 +356,7 @@
 }
 .se-matrix-xlabel {
   text-align: center;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.14em;
@@ -373,7 +373,7 @@
 }
 .se-matrix-detail-coord {
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.14em;
@@ -383,9 +383,9 @@
 }
 .se-matrix-detail-title {
   display: block;
-  font-family: 'Big Shoulders Display', 'Mulish', sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
+  font-family: 'Mulish', sans-serif;
+  text-transform: none;
+  letter-spacing: -0.01em;
   font-size: 1.2rem;
   color: var(--lagoon);
   line-height: 1.1;
@@ -416,7 +416,7 @@
   text-align: center;
 }
 .se-subscribe-eyebrow {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 800;
   font-size: 0.8rem;
   letter-spacing: 0.16em;
@@ -454,7 +454,7 @@
 }
 .se-subscribe-btn {
   flex: 0 0 auto;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -535,7 +535,7 @@
 .se-prompt-copy {
   position: absolute; top: 10px; right: 10px; z-index: 2;
   display: inline-flex; align-items: center; gap: 5px;
-  font-family: 'Big Shoulders Display', sans-serif; font-weight: 700;
+  font-family: 'Mulish', sans-serif; font-weight: 700;
   letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.68rem;
   color: var(--lagoon, #153047);
   background: rgba(255, 255, 255, 0.92);
@@ -652,7 +652,7 @@
   border-bottom: 1px solid var(--line, #D6D8DC);
 }
 .se-compare thead th {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -662,7 +662,7 @@
 .se-compare thead .se-compare-pos { color: var(--poppy, #DB4937); }
 .se-compare thead th img { width: 1.05em; height: 1.05em; vertical-align: -0.16em; margin-right: 0.35em; }
 .se-compare tbody th[scope="row"] {
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -702,7 +702,7 @@
   align-items: center;
   gap: 0.4em;
   cursor: pointer;
-  font-family: 'Big Shoulders Display', sans-serif;
+  font-family: 'Mulish', sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -718,7 +718,7 @@
 .se-prompt-cta-lead { margin: 18px 0 8px; font-size: 0.9rem; color: var(--muted, #6c757d); }
 .se-prompt-link {
   display: inline-flex; align-items: center; gap: 6px;
-  font-family: 'Big Shoulders Display', sans-serif; font-weight: 700;
+  font-family: 'Mulish', sans-serif; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem;
   color: var(--lake, #377BDB); background: #fff;
   border: 1.5px solid var(--lake, #377BDB);
@@ -748,7 +748,7 @@
   grid-column: 1; grid-row: 1;
   writing-mode: vertical-rl; transform: rotate(180deg);
   align-self: center; justify-self: center;
-  font-family: 'Big Shoulders Display', sans-serif; font-weight: 700;
+  font-family: 'Mulish', sans-serif; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem;
   color: var(--lagoon, #153047);
 }
@@ -770,7 +770,7 @@
 .se-quadrant-xlab {
   grid-column: 2; grid-row: 2;
   display: flex; justify-content: space-between; align-items: center;
-  font-family: 'Big Shoulders Display', sans-serif; font-weight: 700;
+  font-family: 'Mulish', sans-serif; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem;
   color: var(--lagoon, #153047);
 }
@@ -829,7 +829,7 @@
 .se-prompt-expand {
   margin-top: 10px;
   display: block;
-  font-family: 'Big Shoulders Display', sans-serif; font-weight: 700;
+  font-family: 'Mulish', sans-serif; font-weight: 700;
   text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem;
   color: var(--lagoon, #153047); background: none; border: 0; padding: 0; cursor: pointer;
 }
