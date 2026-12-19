@@ -1302,3 +1302,7 @@ hr.section-divider {
   .th-word { transition: none; }
   .th-word.is-active { background: none; }
 }
+
+/* Become an expert: the one Poppy item in the top nav (links to /expert-application/) */
+.navbar .nav-link.nav-become { color: var(--poppy); }
+.navbar .nav-link.nav-become:hover { color: var(--lagoon); }
