@@ -6,14 +6,14 @@
   const svg = map.querySelector('svg');
   const NS = 'http://www.w3.org/2000/svg';
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Contributors we have co-created with, each with the brand they are from.
+  // Placeholder faces (free Pexels and Unsplash stock photos), not real people from these brands. Each carries a brand chip (Evan, Dec 19).
   const voices = [
-    { x: 135, y: 120, img: 'freddy.jpg', logo: 'logo-paypal.png', brand: 'PayPal' },
-    { x: 455, y: 100, img: 'ana.jpg', logo: 'logo-spotify.png', brand: 'Spotify' },
-    { x: 300, y: 235, img: 'rick.jpg', logo: 'logo-snap.png', brand: 'Snap' },
-    { x: 110, y: 370, img: 'jonathan.jpg', logo: 'logo-roku.png', brand: 'Roku' },
-    { x: 495, y: 315, img: 'eyal.jpg', logo: 'logo-meta.png', brand: 'Meta' },
-    { x: 515, y: 480, img: 'henry.jpg', logo: 'logo-netflix.png', brand: 'Netflix' },
+    { x: 135, y: 120, img: 'voice-1.jpg', logo: 'logo-paypal.png', brand: 'PayPal' },
+    { x: 455, y: 100, img: 'voice-2.jpg', logo: 'logo-spotify.png', brand: 'Spotify' },
+    { x: 300, y: 235, img: 'voice-3.jpg', logo: 'logo-snap.png', brand: 'Snap' },
+    { x: 110, y: 370, img: 'voice-4.jpg', logo: 'logo-roku.png', brand: 'Roku' },
+    { x: 495, y: 315, img: 'voice-5.jpg', logo: 'logo-meta.png', brand: 'Meta' },
+    { x: 515, y: 480, img: 'voice-6.jpg', logo: 'logo-netflix.png', brand: 'Netflix' },
   ];
   let s = 11;
   const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
