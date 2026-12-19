@@ -1415,3 +1415,9 @@ hr.section-divider {
 .path-card .path-card-cta { margin-top: auto; }
 .path-ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(219,73,55,.1); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
 .path-ic svg { width: 22px; height: 22px; fill: none; stroke: var(--poppy); stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
+.why-cm { padding-bottom: 2.5rem; }
+.out-cm { padding-top: 2.5rem; }
+.out-card { height: 100%; border-radius: 16px; padding: 1.75rem 1.6rem; background: var(--ash); }
+.out-card .why-ic { width: 44px; height: 44px; margin-bottom: 1rem; }
+.out-card h3 { font-weight: 800; font-size: 1.3rem; margin: 0 0 .5rem; color: var(--lagoon); text-transform: none; }
+.out-card p { color: var(--muted); line-height: 1.55; margin: 0; }
