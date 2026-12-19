@@ -1485,3 +1485,4 @@ hr.section-divider {
 .read-next { border-radius: 20px; background: var(--ash-warm, #F4ECDF); padding: 2rem; display: flex; gap: 2rem; align-items: center; text-decoration: none; color: var(--lagoon); }
 .read-next img { width: 300px; max-width: 40%; border-radius: 12px; }
 .read-next .rn-title { font-weight: 800; font-size: 1.6rem; letter-spacing: -.02em; line-height: 1.2; margin-top: .5rem; }
+.why-head .hl-u { background: linear-gradient(to top, var(--daffodil) 0, var(--daffodil) 34%, transparent 34%); padding: 0 .05em; }
