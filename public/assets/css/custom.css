@@ -1411,3 +1411,7 @@ hr.section-divider {
 .why-top .why-k { margin: 0 !important; }
 .why-ic { width: 36px; height: 36px; border-radius: 10px; background: rgba(219,73,55,.1); display: inline-flex; align-items: center; justify-content: center; flex: none; }
 .why-ic svg { width: 20px; height: 20px; fill: none; stroke: var(--poppy); stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
+.path-card { display: flex !important; flex-direction: column; height: 100%; }
+.path-card .path-card-cta { margin-top: auto; }
+.path-ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(219,73,55,.1); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+.path-ic svg { width: 22px; height: 22px; fill: none; stroke: var(--poppy); stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
