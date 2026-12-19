@@ -1355,14 +1355,16 @@ hr.section-divider {
 .mm-row { display: flex; align-items: center; gap: .45rem; margin-top: .25rem; }
 .mm-row .mm-big { margin: 0; }
 .mm-ic { width: 28px; height: 28px; border-radius: 50%; background: var(--lake); display: inline-flex; align-items: center; justify-content: center; }
-.mm-ic svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mm-ic svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
 .mm-hbar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; margin: .5rem 0 .4rem; gap: 2px; }
-.mm-hbar i { width: var(--w); } .mm-hbar .tgt { background: var(--poppy); } .mm-hbar .adr { background: #7fa9e6; } .mm-hbar .eco { background: #c3d6ee; } .mm-hbar .oth { background: #e3eaf0; }
+.mm-card { --t-tgt: #3fb57a; --t-adr: var(--lake); --t-eco: #e8b86a; --t-oth: #dfe6ec; }
+.mm-hbar i { width: var(--w); } .mm-hbar .tgt { background: var(--t-tgt); } .mm-hbar .adr { background: var(--t-adr); } .mm-hbar .eco { background: var(--t-eco); } .mm-hbar .oth { background: var(--t-oth); }
 .mm-legend { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .15rem .8rem; font-size: .62rem; }
 .mm-legend li { white-space: nowrap; display: flex; align-items: center; gap: .3rem; color: var(--muted); font-weight: 700; }
-.mm-legend li::before { content: ""; width: 7px; height: 7px; border-radius: 2px; flex: none; }
+.mm-legend li svg { width: 13px; height: 13px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
+.mm-legend li > i { width: 9px; height: 9px; margin: 0 2px; border-radius: 2px; background: var(--t-oth); flex: none; }
 .mm-legend li span { flex: 1; } .mm-legend li b { color: var(--lagoon); }
-.mm-legend .tgt::before { background: var(--poppy); } .mm-legend .adr::before { background: #7fa9e6; } .mm-legend .eco::before { background: #c3d6ee; } .mm-legend .oth::before { background: #e3eaf0; }
+.mm-legend .tgt svg { color: var(--t-tgt); } .mm-legend .adr svg { color: var(--t-adr); } .mm-legend .eco svg { color: var(--t-eco); }
 .mm-legend .tgt span { color: var(--lagoon); }
 .mm-deals i:nth-child(1) { background: var(--poppy); } .mm-deals i:nth-child(2) { background: #e98a7d; } .mm-deals i:nth-child(3) { background: #f3bdb5; }
 .mm-deals { margin-bottom: .2rem; }
