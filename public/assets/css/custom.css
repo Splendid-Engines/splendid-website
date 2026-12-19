@@ -1437,3 +1437,12 @@ hr.section-divider {
   display: inline-block;
   line-height: 1.4;
 }
+
+/* ---------- Why community marketing: outcome + proof in one card ---------- */
+.oc-cm { padding-bottom: 5rem; }
+.oc-card .oc-ic { width: 44px; height: 44px; margin-bottom: 1rem; }
+.oc-card h3 { font-size: 1.3rem; margin-bottom: .4rem; }
+.oc-card .oc-desc { margin-bottom: 1.25rem; }
+.oc-proof { margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--line); display: flex; flex-direction: column; }
+.oc-proof .why-k { margin-bottom: .35rem !important; }
+.oc-proof .why-src { margin-top: 0 !important; }
