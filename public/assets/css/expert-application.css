@@ -5,16 +5,6 @@
 .ea-hero { padding-bottom: 3rem; }
 .ea-hero .hero-headline { color: #fff; }
 .ea-hero .ea-hl { color: var(--daffodil); }
-/* Daffodil highlighter on dark: one word, Lagoon text on a Daffodil block */
-.ea-hero .ea-mark {
-  background: var(--daffodil);
-  color: var(--lagoon);
-  padding: 0 .14em;
-  margin: 0 -.02em;
-  border-radius: .06em;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
 .ea-hero .hero-body { max-width: 520px; }
 .ea-ctas { display: flex; gap: .75rem; flex-wrap: wrap; }
 
