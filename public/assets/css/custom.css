@@ -1310,7 +1310,7 @@ hr.section-divider {
 }
 
 /* ---------- Home hero: market map (two columns, white) ---------- */
-.hero-map { position: relative; overflow: hidden; padding: 5rem 0 2.5rem;
+.hero-map { position: relative; overflow: hidden; padding: 1rem 0 2.5rem;
   background: radial-gradient(1200px 500px at 85% 40%, var(--ash) 0%, var(--snow) 70%); }
 .hero-map .row { align-items: center; }
 .hero-map-copy { max-width: 560px; }
@@ -1346,30 +1346,38 @@ hr.section-divider {
   .mm-voice .nm { font-size: .62rem; }
 }
 
-/* ---------- Home hero: three small example cards (static, one soft fade-in) ---------- */
-.mm-card { position: absolute; z-index: 2; background: #fff; border-radius: 12px; padding: .6rem .8rem .65rem; line-height: 1.2;
+/* ---------- Home hero: three small cards (static, one soft fade-in) ---------- */
+.mm-card { position: absolute; z-index: 2; background: #fff; border-radius: 12px; padding: .65rem .85rem .7rem; line-height: 1.2;
   box-shadow: 0 10px 26px -12px rgba(21,48,71,.35); border: 1px solid var(--line); color: var(--lagoon); animation: mm-in .6s ease-out both; }
-.mm-card-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
-.mm-card-t { font-size: .7rem; font-weight: 800; white-space: nowrap; }
-.mm-ex { font-size: .55rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: var(--ash); border-radius: 999px; padding: .08rem .4rem; }
+.mm-card-t { font-size: .72rem; font-weight: 800; white-space: nowrap; }
 .mm-big { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; margin-top: .2rem; }
 .mm-card-s { font-size: .68rem; color: var(--muted); }
-.mm-hbar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; margin: .5rem 0 .35rem; }
-.mm-hbar i { width: var(--w); } .mm-hbar .eco { background: #dbe7ee; } .mm-hbar .adr { background: #a9c8f1; } .mm-hbar .tgt { background: var(--poppy); }
-.mm-legend { display: flex; gap: .5rem; font-size: .58rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
-.mm-legend span::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 2px; margin-right: .2rem; }
-.mm-legend .eco::before { background: #dbe7ee; } .mm-legend .adr::before { background: #a9c8f1; } .mm-legend .tgt::before { background: var(--poppy); }
-.mm-legend .tgt { color: var(--lagoon); }
-.mm-card.k1 { left: -8%; top: 40%; width: 41%; }
-.mm-card.k2 { right: -4%; top: 34%; animation-delay: .15s; }
-.mm-card.k3 { left: 38%; bottom: 0; animation-delay: .3s; }
+.mm-row { display: flex; align-items: center; gap: .45rem; margin-top: .25rem; }
+.mm-row .mm-big { margin: 0; }
+.mm-ic { width: 28px; height: 28px; border-radius: 50%; background: var(--lake); display: inline-flex; align-items: center; justify-content: center; }
+.mm-ic svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.mm-hbar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; margin: .5rem 0 .4rem; gap: 2px; }
+.mm-hbar i { width: var(--w); } .mm-hbar .tgt { background: var(--poppy); } .mm-hbar .adr { background: #7fa9e6; } .mm-hbar .eco { background: #c3d6ee; } .mm-hbar .oth { background: #e3eaf0; }
+.mm-legend { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .15rem .8rem; font-size: .62rem; }
+.mm-legend li { white-space: nowrap; display: flex; align-items: center; gap: .3rem; color: var(--muted); font-weight: 700; }
+.mm-legend li::before { content: ""; width: 7px; height: 7px; border-radius: 2px; flex: none; }
+.mm-legend li span { flex: 1; } .mm-legend li b { color: var(--lagoon); }
+.mm-legend .tgt::before { background: var(--poppy); } .mm-legend .adr::before { background: #7fa9e6; } .mm-legend .eco::before { background: #c3d6ee; } .mm-legend .oth::before { background: #e3eaf0; }
+.mm-legend .tgt span { color: var(--lagoon); }
+.mm-deals i:nth-child(1) { background: var(--poppy); } .mm-deals i:nth-child(2) { background: #e98a7d; } .mm-deals i:nth-child(3) { background: #f3bdb5; }
+.mm-deals { margin-bottom: .2rem; }
+.mm-deal-l { display: flex; gap: 2px; font-size: .58rem; font-weight: 700; color: var(--muted); }
+.mm-deal-l span { width: var(--w); }
+.mm-card.k1 { left: -13%; top: 39%; width: 47%; }
+.mm-card.k2 { right: -5%; top: 32%; animation-delay: .15s; }
+.mm-card.k3 { left: 36%; bottom: -2%; width: 34%; animation-delay: .3s; }
 @keyframes mm-in { from { opacity: 0; transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .mm-card { animation: none; } }
 @media (max-width: 991px) {
   .mm-cards { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: .75rem; }
   .mm-card, .mm-card.k1, .mm-card.k2, .mm-card.k3 { position: static; width: auto; min-width: 0; }
-  .mm-card-top { flex-wrap: wrap; row-gap: .2rem; }
   .mm-card.k1 { grid-column: 1 / -1; }
+  .mm-card-t { white-space: normal; }
 }
 
 /* ---------- Home: Why community marketing + How it works ---------- */
@@ -1377,9 +1385,10 @@ hr.section-divider {
 .why-head h2 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; font-size: clamp(2rem, 3.4vw, 2.75rem); margin: .4rem 0 .75rem; text-transform: none; }
 .why-lede { font-size: 1.15rem; color: var(--muted); margin: 0; }
 .why-card { height: 100%; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 16px; padding: 1.75rem 1.6rem; background: #fff; }
-.why-card .why-n { font-weight: 800; font-size: clamp(2.8rem, 4.4vw, 3.6rem); line-height: 1; letter-spacing: -0.03em; color: var(--poppy); margin: 0 0 .5rem; }
+.why-k { font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted) !important; margin: 0 0 .5rem !important; }
+.why-card .why-n { font-weight: 800; font-size: clamp(2.4rem, 3.6vw, 3rem); line-height: 1; letter-spacing: -0.03em; color: var(--poppy); margin: 0 0 .5rem; }
 .why-card .why-n small { display: block; font-size: .24em; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: .3em; }
-.why-card .why-n.why-word { padding-top: .38em; }
+
 .why-card h3 { font-weight: 800; font-size: 1.15rem; margin: 0 0 .5rem; color: var(--lagoon); text-transform: none; }
 .why-card p { color: var(--muted); line-height: 1.55; margin: 0 0 1rem; }
 .why-cmp { display: grid; gap: 6px; margin-bottom: 1rem; }
