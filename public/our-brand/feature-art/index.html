@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="robots" content="noindex" />
+<title>Feature art generator - Splendid Engines</title>
+<!--
+  FEATURE ART GENERATOR (Splendid brand kit)
+  Renders the social image (1200x630, f=og), LinkedIn portrait (1080x1350, f=sq)
+  and the on-site blog feature image (1600x900, f=bl) for every writing piece.
+  Params: k=community|essay|report, f=og|sq|bl, g=1 shows crop guides.
+  Community pieces: ph=<preset> (see PEOPLE below), or set q, nm, rl, cut, logo
+  (image URL) or logotext in the URL for a new person.
+  Export: scripts/render-feature-art.sh <slug> <preset>
+  Rules: quotes always in Poppy quote marks; a featured person shows THEIR
+  company logo, not ours; all text and logos stay inside the 1080x540 safe zone;
+  cut-outs are crisp head-and-shoulders PNG/WebP standing on the bottom edge.
+-->
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--lagoon:#153047;--poppy:#DB4937;--lake:#377BDB;--daffodil:#F2ED44;--snow:#fff;--ash:#EBF4F7;--warm:#F4ECDF;--muted:rgba(21,48,71,.62)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mulish,sans-serif;background:#ddd}
+.art{position:relative;overflow:hidden;color:var(--lagoon)}
+.og{width:1200px;height:630px}.sq{width:1080px;height:1350px}
+.h{font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.eb .ebi{height:1.25em;width:auto;margin-right:.5em;vertical-align:-.28em}
+.eb{font-weight:800;font-size:22px;letter-spacing:.16em;text-transform:uppercase;color:var(--poppy)}
+.hl{background:linear-gradient(to top,transparent 6%,var(--daffodil) 6%,var(--daffodil) 40%,transparent 40%);padding:0 .04em}
+.brand{position:absolute;display:flex;align-items:center;gap:14px;font-weight:800;font-size:22px;letter-spacing:-.01em}
+.brand img{width:40px;height:40px}
+.dark{background:var(--lagoon);color:#fff}.dark .eb{color:var(--poppy)}
+.rule{width:64px;height:6px;background:var(--poppy);border-radius:3px}
+/* community */
+.c{background:var(--ash)}
+.c .txt{position:absolute;left:72px;top:72px;width:540px}
+.c .q{font-size:60px;margin-top:26px;position:relative;text-indent:-.42em}
+.c .q.lg{font-size:50px}
+.sq.c .q.lg{font-size:64px}
+.c .qm{display:block;font-weight:800;font-size:150px;line-height:.6;height:62px;color:var(--poppy);margin-top:24px;text-indent:0}
+.logo-them{position:absolute;display:flex;align-items:center;gap:12px}.logo-them img{height:46px;width:auto}
+.qo{color:var(--poppy)}
+.c .who{position:absolute;left:72px;bottom:118px;font-size:26px;line-height:1.35}
+.c .who b{display:block;font-weight:800;font-size:30px;color:var(--poppy)}
+.c .ph{position:absolute;right:56px;top:56px;bottom:56px;width:420px;border-radius:28px;overflow:hidden;background:var(--lagoon)}
+.c .ph img{width:100%;height:100%;object-fit:cover}
+.c .brand{left:72px;bottom:56px}
+.c .sil{position:absolute;bottom:0;height:auto;filter:drop-shadow(0 10px 30px rgba(21,48,71,.12))}
+.og .sil{right:60px;height:570px;max-width:560px;object-fit:contain;object-position:right bottom}
+.sq .sil{right:0;height:780px;max-width:640px;object-fit:contain;object-position:right bottom}
+.sq.c .who{bottom:150px!important}.sq.c .brand.logo-them{left:72px!important;right:auto!important;bottom:72px!important}
+/* essay */
+.e{background:var(--warm)}
+.e .txt{position:absolute;left:80px;top:80px;right:80px}
+.e .t{font-size:84px;margin-top:30px;max-width:980px}
+.e .brand{left:80px;bottom:60px}
+.e .by{position:absolute;right:80px;bottom:62px;font-size:24px;color:var(--muted);font-weight:600}
+.e .dots{position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;border:40px solid rgba(219,73,55,.12)}
+/* report */
+.r .txt{position:absolute;left:80px;top:80px;width:480px}
+.r .t{font-size:70px;margin-top:28px}
+.r .num{position:absolute;right:80px;top:110px;text-align:right}
+.r .num .n{font-weight:800;font-size:210px;letter-spacing:-.04em;line-height:.9}
+.r .num .n span{color:var(--daffodil)}
+.r .num .l{font-size:26px;max-width:380px;margin-left:auto;margin-top:16px;opacity:.85;line-height:1.35}
+.r .brand{left:80px;bottom:60px}
+/* square */
+.sq.c .txt{width:auto;right:72px}
+.sq.c .q{font-size:72px}
+.sq.c .ph{left:72px;right:auto;top:auto;bottom:90px;width:540px;height:700px}
+.sq.c .who{left:72px;bottom:110px}
+.sq.c .brand{left:auto;right:72px;bottom:120px}
+.sq.c .ph img{object-position:center 25%}
+.sq.e .t{font-size:104px}
+.sq.r .num{left:80px;right:auto;top:auto;bottom:200px;text-align:left}
+.sq.r .num .l{margin-left:0}
+.sq.r .txt{width:900px}.sq.r .num .n{font-size:300px}.sq.r .t{font-size:88px}
+
+/* circle headshot, no box */
+.c .ph{background:none!important;border-radius:0!important;overflow:visible!important}
+.c .disc{position:absolute;border-radius:50%;overflow:hidden;background:var(--warm)}
+.c .disc img{position:absolute;left:0;bottom:0;width:100%;height:auto}
+.e .byl{position:absolute;right:80px;bottom:60px;font-size:26px;font-weight:700;color:var(--lagoon)}
+.e .byl span{color:var(--poppy)}
+/* blog feature image (on-site, no headline: the page carries it) */
+.bl{width:1600px;height:900px}
+.bc{background:var(--ash-warm,#F4ECDF)}
+.bc .ring{position:absolute;border-radius:50%;border:2px solid rgba(21,48,71,.07)}
+.bc .bsil{position:absolute;left:50%;bottom:0;height:800px;max-width:900px;object-fit:contain;object-position:center bottom;transform:translateX(-50%);filter:drop-shadow(0 12px 36px rgba(21,48,71,.15))}
+.bc .ph{position:absolute;left:50%;top:50%;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;overflow:hidden;border:10px solid rgba(255,255,255,.12)}
+.bc .ph img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.bc .chip{position:absolute;right:70px;bottom:70px;box-shadow:0 8px 24px rgba(21,48,71,.12);background:#fff;border-radius:999px;padding:22px 46px;display:flex;align-items:center}
+.bc .chip img{height:60px!important}.bc .chip b{font-size:44px!important}
+.be{background:var(--warm);display:flex;align-items:center;justify-content:center}
+.be .w{font-weight:800;font-size:230px;letter-spacing:-.04em;color:var(--lagoon)}
+.be .ic{position:absolute;left:80px;top:80px;width:72px;height:72px}
+.br{background:var(--lagoon);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.br .n{font-weight:800;font-size:380px;letter-spacing:-.05em;line-height:.85}.br .n span{color:var(--daffodil)}
+.br .l{font-size:34px;opacity:.8;margin-top:30px}
+.guides{position:absolute;inset:0;pointer-events:none}
+.guides div{position:absolute;border:3px dashed}
+.guides span{position:absolute;font:700 18px Mulish;padding:2px 8px;color:#fff}
+</style></head><body>
+<div id="root"></div>
+<script>
+const p=new URLSearchParams(location.search);const k=p.get('k')||'community',f=p.get('f')||'og';
+const mark='<img src="/assets/img/favicon-splendid.svg" alt="">Splendid Engines';
+const PEOPLE={ian:['If creative feels stale, don&rsquo;t fix the ad. Fix the <span class="hl">system</span>.','Ian Koff','Founder, Just Cause &amp; Stratos','<img src="/assets/img/logos/justcause.png" alt="Just Cause">'],
+susan:['Content is just to connect <span class="hl">people</span>.','Susan Arendt','Content Director, Highwire','<img src="/assets/img/logos/highwire.svg" alt="Highwire" style="height:34px">'],
+lomit:['Seven out of 10 times a person doesn&rsquo;t even <span class="hl">exist</span>.','Lomit Patel','Growth leader and author of Lean AI','<b style="font-size:28px;letter-spacing:-.01em">Lomit Patel <span style="color:var(--poppy)">Growth</span></b>']};
+const CUT={ian:'/assets/img/people/ian-koff-cutout.webp',susan:'/assets/img/people/susan-arendt-cutout.webp',lomit:'/assets/img/people/lomit-patel-cutout.webp'};
+const PH=p.get('ph')||'ian';let [Q,NM,RL,LG]=PEOPLE[PH]||['','','',''];let CUTSRC=p.get('cut')||CUT[PH];
+if(p.get('q'))Q=p.get('q');if(p.get('nm'))NM=p.get('nm');if(p.get('rl'))RL=p.get('rl');
+if(p.get('logo'))LG=`<img src="${p.get('logo')}" alt="">`;else if(p.get('logotext'))LG=`<b style="font-size:28px">${p.get('logotext')}</b>`;
+const T={
+community:`<div class="art c ${f}"><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="">Community &middot; Interview</div><div class="h q${Q.length>45?" lg":""}"><span class="qo">&ldquo;</span>${Q}<span class="qo">&rdquo;</span></div></div>
+<div class="who"><b>${NM}</b>${RL}</div><img class="sil" src="${CUTSRC}" alt=""><div class="brand logo-them">${LG}</div></div>`,
+essay:`<div class="art e ${f}"><div class="dots"></div><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg" alt="">Essay</div><div class="h t">Marketers: stop personalizing and get <span class="hl">personal</span>.</div></div>
+<div class="brand">${mark}</div><div class="byl"><span>By</span> Evan Fradley-Pereira</div></div>`,
+report:`<div class="art r dark ${f}"><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/signal.svg" alt="">Flagship report</div><div class="h t">The B2B trust gap.</div></div>
+<div class="num"><div class="n">400<span>+</span></div><div class="l">senior B2B buyers on why vendor marketing is losing the trust war</div></div>
+<div class="brand">${mark.replace('favicon-splendid','favicon-splendid')}</div></div>`};
+
+const rings=[300,520,740,960,1180].map(r=>`<div class="ring" style="width:${r}px;height:${r}px;left:${800-r/2}px;top:${450-r/2}px"></div>`).join('');
+T['community-blog']=`<div class="art bl bc">${rings}<img class="bsil" src="${CUTSRC}" alt=""><div class="chip">${LG}</div></div>`;
+T['essay-blog']=`<div class="art bl be"><img class="ic" src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg"><div class="w">get <span class="hl">personal</span>.</div><div class="byl" style="position:absolute;right:80px;bottom:60px;font-size:34px;font-weight:700;color:var(--lagoon)"><span style="color:var(--poppy)">By</span> Evan Fradley-Pereira</div></div>`;
+T['report-blog']=`<div class="art bl br"><div class="n">400<span>+</span></div><div class="l">senior B2B buyers</div></div>`;
+document.getElementById('root').innerHTML=T[f=='bl'?k+'-blog':k];
+if(p.get('g')){document.querySelector('.art').insertAdjacentHTML('beforeend',`<div class="guides"><div style="left:60px;right:60px;top:45px;bottom:45px;border-color:#2bb673"></div><span style="left:64px;top:49px;background:#2bb673">Safe zone 1080x540: all text and logos</span><div style="left:0;right:0;top:15px;bottom:15px;border-color:#377BDB"></div><span style="right:64px;bottom:19px;background:#377BDB">X 2:1 crop</span><div style="left:285px;right:285px;top:0;bottom:0;border-color:#DB4937"></div><span style="left:289px;bottom:4px;background:#DB4937">Square thumbnail (center)</span></div>`)}
+</script><script src="https://static.claydar.com/init.v1.js?id=cWRsely5TB"></script>
+</body></html>

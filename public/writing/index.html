@@ -53,241 +53,154 @@
 
 <main>
 
-  <!-- HERO -->
-  <section class="hero text-center bg-snow">
-    <div class="container container-narrow">
-      <span class="eyebrow">Writing</span>
-      <h1 class="hero-headline">
-        Some things we've <span class="hl">written</span>.
-      </h1>
-      <p class="hero-body">
-        Each piece is its own thing, written when there was something worth writing about. No post treadmill, no SEO listicles.
-      </p>
+  <!-- LEAD STORY (Index A). Newest piece leads; its social image is the art. -->
+  <section class="ix-lead-section bg-snow">
+    <div class="container">
+      <div class="row g-4 g-lg-5 align-items-center">
+        <div class="col-lg-5 ix-lead"><a href="/writing/ian-koff-fractional-leadership-ai-friction/"><img src="/assets/img/writing/ian-koff-fractional-leadership-ai-friction-social.jpg" alt="" /></a></div>
+        <div class="col-lg-7">
+          <span class="ix-eb mt-0"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Latest &middot; Community</span>
+          <a href="/writing/ian-koff-fractional-leadership-ai-friction/" class="text-decoration-none"><h1 class="ix-h mt-2">Tell the Truth Faster: Ian Koff on Fractional Leadership.</h1></a>
+          <p class="ix-dek mt-3">The founder of JUST CAUSE and STRATOS on why better work starts with honest friction, fixing stale creative systems, and using AI for friction instead of validation.</p>
+          <div class="ix-meta mt-3">August 4, 2026</div>
+          <a class="btn-se-primary mt-4 d-inline-block" href="/writing/ian-koff-fractional-leadership-ai-friction/">Read the piece</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ESSAY LIST -->
-  <section class="section bg-snow">
-    <div class="container container-narrow">
-      <ul class="list-unstyled mb-0">
-        <!--
-          To add a new piece: create writing/<slug>/index.html (copy
-          writing/_template/ as a starting point), set its
-          article:published_time, and add an item here by copying an
-          existing entry below. Order is newest-first. Use the original
-          publish date. Then run `npm run feeds:build`.
-        -->
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/case-study/" class="entry-image text-decoration-none">
-              <img src="/assets/img/case-study/modl-team.jpg" alt="The modl.ai community marketing case study" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/briefcase.svg" alt="" />Case study</span>
-              <a href="/case-study/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">How We Helped modl.ai Slash CPL by 75% and Drive $1M+ in Pipeline.</h2>
-              </a>
-              <p class="text-muted-se mb-2">A community marketing program that generated 260+ qualified leads and over $1M in pipeline at $85 per lead, with no paid ads.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">modl.ai &middot; B2B SaaS</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/ian-koff-fractional-leadership-ai-friction/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/ian-koff-fractional-leadership-ai-friction.png" alt="Ian Koff, Founder of Just Cause &amp; Stratos" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/ian-koff-fractional-leadership-ai-friction/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">Tell the Truth Faster: Ian Koff on Fractional Leadership.</h2>
-              </a>
-              <p class="text-muted-se mb-2">The founder of JUST CAUSE and STRATOS on why better work starts with honest friction, fixing stale creative systems, and using AI for friction instead of validation.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">August 4, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/susan-arendt-attention-is-earned-not-owed/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/susan-arendt-attention-is-earned-not-owed.png" alt="Susan Arendt, Content Director at Highwire" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/susan-arendt-attention-is-earned-not-owed/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">Susan Arendt on Why Attention Is Earned, Not Owed.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Highwire's Content Director on why content is just people trying to reach people, and what that means for teams drowning in AI-written noise.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">July 15, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/digital-body-language/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/digital-body-language.png" alt="A hand-written letter rendered in ASCII art" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg" alt="" />Essay</span>
-              <a href="/writing/digital-body-language/" class="d-block text-decoration-none" data-sync-title>
-                <h2 class="h3 mb-2 mt-2 text-lagoon">Marketers: Stop Personalizing and Get Personal.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Personalizing outbound is the rage. We think that is backwards. The case for personal over personalized, and what to send instead.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">June 28, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/mass-vs-niche-appeal/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/feature-mass-vs-niche.png" alt="Mass vs. niche content strategy illustration" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/content-project.svg" alt="" />Article</span>
-              <a href="/writing/mass-vs-niche-appeal/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">Why Your Best Content Should Reach The Fewest People.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Most B2B companies chase mass appeal content. The data says that's the wrong call.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">June 17, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/community-interview-b2b-pipeline/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/community-interview-b2b-pipeline.png" alt="The community interview as a sales motion" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/content-project.svg" alt="" />Article</span>
-              <a href="/writing/community-interview-b2b-pipeline/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">The Community Interview Does Three Jobs. Most Teams Only See One.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Most B2B teams treat the community interview as a content step. It's your warmest sales motion. Here's why it works and how to run one.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">May 29, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/lomit-patel-tyb-pre-meeting-research/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/lomit-patel-tyb-pre-meeting-research.png" alt="Lomit Patel on pre-meeting research" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/lomit-patel-tyb-pre-meeting-research/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">Lomit Patel on the B2B Sale You're Losing Before the Meeting Starts.</h2>
-              </a>
-              <p class="text-muted-se mb-2">The Chief Growth and Marketing Officer at TYB on why the buyer journey now happens upstream of every sales call, and what vendors should do about it.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">May 25, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/xbox-controller/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/xbox-controller-og.png" alt="An Xbox controller rendered in ASCII art" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/content-project.svg" alt="" />Article</span>
-              <a href="/writing/xbox-controller/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">I Ditched My Keyboard for an Xbox Controller. Work Has Never Been More Fun.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Claude, wireless headphones, and an Xbox controller. More done and more fun. Here&rsquo;s my setup.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">May 15, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/b2b-trust-gap/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/b2b-trust-gap-2.png" alt="The B2B Trust Gap report cover" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/signal.svg" alt="" />Flagship report</span>
-              <a href="/writing/b2b-trust-gap/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">The B2B Trust Gap.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Your buyers trust each other, not you. Not yet. A survey of 400 senior B2B buyers on why vendor marketing is losing the trust war.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">May 14, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/morgan-friberg-community-marketing/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/morgan-friberg-community-marketing.png" alt="Morgan Friberg on community marketing" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/morgan-friberg-community-marketing/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">How Morgan Friberg Helped Build a Winning Community Marketing Program.</h2>
-              </a>
-              <p class="text-muted-se mb-2">In modern marketing, demonstrating value matters more than high production budgets.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">April 28, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/b2b-marketing-tips-taissia-bidease/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/b2b-marketing-tips-taissia-bidease.png" alt="Taissia Belozerova on data and instinct in marketing" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/b2b-marketing-tips-taissia-bidease/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">Taissia Belozerova On Balancing Data and Instinct in Community Marketing.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Analytics and gut checks both have their place, but real beauty is where they meet in the middle.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">April 28, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/pfu-america-marketing-tips-ellen-zarate/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/pfu-america-marketing-tips-ellen-zarate.png" alt="Ellen Zarate on AI and customer trust" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/pfu-america-marketing-tips-ellen-zarate/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">PFU's Ellen Zarate On Leveraging AI Without Killing Customer Trust.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Why you should start treating AI as an intern and prioritizing unscalable human conversations right now.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">March 10, 2026</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/scott-reyburn-content-strategy/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/scott-reyburn-content-strategy.png" alt="Scott Reyburn on content strategy" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/scott-reyburn-content-strategy/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">How Veteran Marketer Scott Reyburn Builds Trust and Accelerates Pipeline Through Content.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Scott Reyburn on why the best content programs are built around real expert voices, not corporate messaging.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">December 29, 2025</div>
-            </div>
-          </div>
-        </li>
-        <li class="py-4 border-top" style="border-color: var(--line) !important;">
-          <div class="entry-with-image">
-            <a href="/writing/ted-verani-modl-ai-wappier/" class="entry-image text-decoration-none">
-              <img src="/assets/img/writing/ted-verani-modl-ai-wappier.png" alt="Ted Verani on community-led marketing" style="width:100%;height:100%;object-fit:cover;display:block;" />
-            </a>
-            <div>
-              <span class="eyebrow eyebrow-ico"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
-              <a href="/writing/ted-verani-modl-ai-wappier/" class="d-block text-decoration-none">
-                <h2 class="h3 mb-2 mt-2 text-lagoon">GTM Veteran Ted Verani Talks Community-Led Marketing For B2B.</h2>
-              </a>
-              <p class="text-muted-se mb-2">Ted explains why businesses that invest in their community and let customers do the talking are more likely to succeed.</p>
-              <div class="text-muted-se" style="font-size: 0.9rem;">November 30, 2025</div>
-            </div>
-          </div>
-        </li>
-      </ul>
+  <!-- ALL PIECES. To add a piece: copy writing/_template/, then add a card here
+       (newest first) and move the old lead into the grid. Card art is the piece's
+       social image (scripts/render-feature-art.sh) or its existing feature image.
+       data-type: community | essay | report | case. Then run `npm run feeds:build`. -->
+  <section class="section bg-snow" style="padding-top:1.5rem">
+    <div class="container">
+      <div class="ix-pills" role="group" aria-label="Filter by type">
+        <button type="button" class="ix-pill on" data-filter="all">All</button>
+        <button type="button" class="ix-pill" data-filter="community"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</button>
+        <button type="button" class="ix-pill" data-filter="essay"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg" alt="" />Essays</button>
+        <button type="button" class="ix-pill" data-filter="report"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/signal.svg" alt="" />Reports</button>
+        <button type="button" class="ix-pill" data-filter="case"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/briefcase.svg" alt="" />Case studies</button>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 ix-item" data-type="case">
+          <a href="/case-study/" class="ix-card">
+            <img class="ix-img" src="/assets/img/case-study/modl-team.jpg" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/briefcase.svg" alt="" />Case study</span>
+            <h3>How We Helped modl.ai Slash CPL by 75% and Drive $1M+ in Pipeline.</h3>
+            <p>A community marketing program that generated 260+ qualified leads and over $1M in pipeline at $85 per lead, with no paid ads.</p>
+            <div class="ix-meta">modl.ai &middot; B2B SaaS</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/susan-arendt-attention-is-earned-not-owed/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/susan-arendt-attention-is-earned-not-owed-social.jpg" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>Susan Arendt on Why Attention Is Earned, Not Owed.</h3>
+            <p>Highwire's Content Director on why content is just people trying to reach people, and what that means for teams drowning in AI-written noise.</p>
+            <div class="ix-meta">July 15, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="essay">
+          <a href="/writing/digital-body-language/" class="ix-card" data-sync-title>
+            <img class="ix-img" src="/assets/img/writing/digital-body-language.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg" alt="" />Essay</span>
+            <h3>Marketers: Stop Personalizing and Get Personal.</h3>
+            <p>Personalizing outbound is the rage. We think that is backwards. The case for personal over personalized, and what to send instead.</p>
+            <div class="ix-meta">June 28, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="essay">
+          <a href="/writing/mass-vs-niche-appeal/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/feature-mass-vs-niche.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/content-project.svg" alt="" />Article</span>
+            <h3>Why Your Best Content Should Reach The Fewest People.</h3>
+            <p>Most B2B companies chase mass appeal content. The data says that's the wrong call.</p>
+            <div class="ix-meta">June 17, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="essay">
+          <a href="/writing/community-interview-b2b-pipeline/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/community-interview-b2b-pipeline.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/content-project.svg" alt="" />Article</span>
+            <h3>The Community Interview Does Three Jobs. Most Teams Only See One.</h3>
+            <p>Most B2B teams treat the community interview as a content step. It's your warmest sales motion. Here's why it works and how to run one.</p>
+            <div class="ix-meta">May 29, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/lomit-patel-tyb-pre-meeting-research/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/lomit-patel-tyb-pre-meeting-research-social.jpg" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>Lomit Patel on the B2B Sale You're Losing Before the Meeting Starts.</h3>
+            <p>The Chief Growth and Marketing Officer at TYB on why the buyer journey now happens upstream of every sales call, and what vendors should do about it.</p>
+            <div class="ix-meta">May 25, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="essay">
+          <a href="/writing/xbox-controller/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/xbox-controller-og.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/content-project.svg" alt="" />Article</span>
+            <h3>I Ditched My Keyboard for an Xbox Controller. Work Has Never Been More Fun.</h3>
+            <p>Claude, wireless headphones, and an Xbox controller. More done and more fun. Here&rsquo;s my setup.</p>
+            <div class="ix-meta">May 15, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="report">
+          <a href="/writing/b2b-trust-gap/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/b2b-trust-gap-2.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/signal.svg" alt="" />Flagship report</span>
+            <h3>The B2B Trust Gap.</h3>
+            <p>Your buyers trust each other, not you. Not yet. A survey of 400 senior B2B buyers on why vendor marketing is losing the trust war.</p>
+            <div class="ix-meta">May 14, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/morgan-friberg-community-marketing/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/morgan-friberg-community-marketing.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>How Morgan Friberg Helped Build a Winning Community Marketing Program.</h3>
+            <p>In modern marketing, demonstrating value matters more than high production budgets.</p>
+            <div class="ix-meta">April 28, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/b2b-marketing-tips-taissia-bidease/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/b2b-marketing-tips-taissia-bidease.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>Taissia Belozerova On Balancing Data and Instinct in Community Marketing.</h3>
+            <p>Analytics and gut checks both have their place, but real beauty is where they meet in the middle.</p>
+            <div class="ix-meta">April 28, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/pfu-america-marketing-tips-ellen-zarate/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/pfu-america-marketing-tips-ellen-zarate.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>PFU's Ellen Zarate On Leveraging AI Without Killing Customer Trust.</h3>
+            <p>Why you should start treating AI as an intern and prioritizing unscalable human conversations right now.</p>
+            <div class="ix-meta">March 10, 2026</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/scott-reyburn-content-strategy/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/scott-reyburn-content-strategy.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>How Veteran Marketer Scott Reyburn Builds Trust and Accelerates Pipeline Through Content.</h3>
+            <p>Scott Reyburn on why the best content programs are built around real expert voices, not corporate messaging.</p>
+            <div class="ix-meta">December 29, 2025</div>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-4 ix-item" data-type="community">
+          <a href="/writing/ted-verani-modl-ai-wappier/" class="ix-card">
+            <img class="ix-img" src="/assets/img/writing/ted-verani-modl-ai-wappier.png" alt="" loading="lazy" />
+            <span class="ix-eb"><img src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="" />Community</span>
+            <h3>GTM Veteran Ted Verani Talks Community-Led Marketing For B2B.</h3>
+            <p>Ted explains why businesses that invest in their community and let customers do the talking are more likely to succeed.</p>
+            <div class="ix-meta">November 30, 2025</div>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -341,6 +254,18 @@
 <script src="/assets/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/subscribe.js" defer></script>
 <script src="/assets/js/writing-index.js" defer></script>
+<script>
+// Index A type filter
+document.querySelectorAll('.ix-pill').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var f = b.getAttribute('data-filter');
+    document.querySelectorAll('.ix-pill').forEach(function (x) { x.classList.toggle('on', x === b); });
+    document.querySelectorAll('.ix-item').forEach(function (it) {
+      it.classList.toggle('hide', f !== 'all' && it.getAttribute('data-type') !== f);
+    });
+  });
+});
+</script>
 
 <!-- Clay web-intent tracking (Claydar). Canonical copy: /_includes/analytics.html. Keep on every page. -->
 <script src="https://static.claydar.com/init.v1.js?id=cWRsely5TB"></script>
