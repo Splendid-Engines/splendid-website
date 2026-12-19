@@ -1359,3 +1359,7 @@ hr.section-divider {
   .mm-chip { display: none; }
   .mm-voice .nm { font-size: .62rem; }
 }
+
+/* Become an expert: the one Poppy item in the top nav (links to /expert-application/) */
+.navbar .nav-link.nav-become { color: var(--poppy); }
+.navbar .nav-link.nav-become:hover { color: var(--lagoon); }
