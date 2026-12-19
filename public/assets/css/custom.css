@@ -1407,3 +1407,7 @@ hr.section-divider {
 .how-step h3 { font-weight: 800; font-size: 1.2rem; margin: 0 0 .5rem; text-transform: none; }
 .how-step p { color: var(--muted); line-height: 1.55; margin: 0 0 1.25rem; }
 .how-out { margin-top: auto; align-self: flex-start; font-size: .78rem; font-weight: 800; color: var(--poppy); border-top: 2px solid var(--poppy); padding-top: .5rem; }
+.why-top { display: flex; align-items: center; gap: .6rem; margin-bottom: .6rem; }
+.why-top .why-k { margin: 0 !important; }
+.why-ic { width: 36px; height: 36px; border-radius: 10px; background: rgba(219,73,55,.1); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.why-ic svg { width: 20px; height: 20px; fill: none; stroke: var(--poppy); stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
