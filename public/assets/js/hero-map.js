@@ -36,11 +36,11 @@
     const p = document.createElementNS(NS, 'path');
     p.setAttribute('d', d); p.setAttribute('class', 'link');
     g.appendChild(p);
-    if (!reduce && i++ % 2 === 0) {
+    if (!reduce && i++ % 4 === 0) {
       const c = document.createElementNS(NS, 'circle');
-      c.setAttribute('r', 2.8); c.setAttribute('class', 'pulse');
+      c.setAttribute('r', 2.2); c.setAttribute('class', 'pulse');
       const m = document.createElementNS(NS, 'animateMotion');
-      m.setAttribute('dur', (3 + r() * 3).toFixed(1) + 's');
+      m.setAttribute('dur', (6 + r() * 4).toFixed(1) + 's');
       m.setAttribute('repeatCount', 'indefinite');
       m.setAttribute('path', d);
       m.setAttribute('begin', (r() * 3).toFixed(1) + 's');
