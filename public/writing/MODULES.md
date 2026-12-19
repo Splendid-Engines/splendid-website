@@ -560,3 +560,19 @@ The gallery at `/our-brand/modules/` is itself a live preview of every module.
 When you add a new module: add its styles to `modules.css`, its behavior to a new
 `assets/js/<module>.js` (the `data-*` hook + IIFE pattern, like `charts.js`), a
 catalog entry here, and a live example to the gallery page.
+
+## Brand kit 1.0 modules (Dec 2026)
+
+| Module | Class | Use |
+| --- | --- | --- |
+| Person fold | `.person-fold` (`.pf-text`, `.pf-media`, `.pf-cutout`, `.pf-logo`) | Hero for community pieces. Crisp head-and-shoulders cut-out from `/assets/img/people/<person>-cutout.webp`, standing on the section's bottom edge. The chip holds the featured person's company logo, never ours. |
+| Image fold | `.article-fold` | Hero for essays and reports. Image is the blog feature image `<slug>-feature.jpg` (1600x900, no headline). |
+| Side rail | `.side-rail` > `.key-takeaways` + `.rail-cta` | Sticky beside the body on desktop: key takeaways and one CTA. |
+| Read next | `.read-next` | One card after the body, using the next piece's social image. |
+| Eyebrow icon | `.eyebrow.eyebrow-ico` | Type icon on every eyebrow: Community `relationship.svg`, Essay `file.svg`, Report `signal.svg`, Case study `briefcase.svg`. |
+
+Feature art for every piece comes from the generator at `/our-brand/feature-art/`
+(noindex). Export with `scripts/render-feature-art.sh <slug> <community|essay|report> [ph=<preset> | q=..&nm=..&rl=..&cut=..&logo=..]`:
+`<slug>-social.jpg` (1200x630, og:image, all text and logos in the 1080x540 safe zone),
+`<slug>-portrait.jpg` (1080x1350, LinkedIn post) and `<slug>-feature.jpg` (1600x900, on-site).
+Quotes always sit in Poppy quote marks. The index card shows the social image.

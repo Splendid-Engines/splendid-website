@@ -1437,3 +1437,51 @@ hr.section-divider {
   display: inline-block;
   line-height: 1.4;
 }
+
+/* ============================================================
+   Brand kit 1.0 (Dec 2026): writing index (Index A) and
+   person fold (Post B). Registry: writing/MODULES.md
+   ============================================================ */
+.eyebrow-ico img { width: 15px; height: 15px; margin: -3px 7px 0 0; vertical-align: middle; display: inline; }
+.ix-lead-section { padding: 2.25rem 0 1.5rem; }
+.ix-lead img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 18px; display: block; background: var(--ash); }
+.ix-h { font-weight: 800; letter-spacing: -.025em; line-height: 1.05; color: var(--lagoon); font-size: clamp(2rem, 4vw, 3rem); }
+.ix-dek { font-size: 1.15rem; color: var(--muted); }
+.ix-meta { font-size: .85rem; color: var(--muted); font-weight: 600; }
+.ix-pills { margin-bottom: 1.5rem; }
+.ix-pill { display: inline-block; padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--line); font-weight: 700; font-size: .9rem; color: var(--lagoon); margin: 0 .35rem .5rem 0; background: #fff; cursor: pointer; }
+.ix-pill img { width: 15px; height: 15px; margin: -3px 6px 0 0; vertical-align: middle; }
+.ix-pill.on { background: var(--lagoon); color: #fff; border-color: var(--lagoon); }
+.ix-card { text-decoration: none; display: block; }
+.ix-card .ix-img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 14px; display: block; background: var(--ash); }
+.ix-card h3 { font-weight: 800; letter-spacing: -.02em; font-size: 1.3rem; line-height: 1.2; margin: .6rem 0 .4rem; color: var(--lagoon); }
+.ix-card p { color: var(--muted); font-size: .95rem; margin-bottom: .5rem; }
+.ix-eb { font-weight: 800; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--poppy); margin-top: 1rem; display: block; }
+.ix-eb img { width: 15px; height: 15px; margin: -3px 7px 0 0; vertical-align: middle; }
+.ix-item.hide { display: none; }
+
+/* Person fold (Post B): title left, crisp cut-out of the featured person right,
+   standing on the section's bottom edge, with THEIR company logo in a chip. */
+.person-fold { background: var(--ash); padding: 3.5rem 0 0; overflow: hidden; }
+.person-fold .pf-text { padding-bottom: 4.5rem; }
+.person-fold .pf-media { position: relative; text-align: center; }
+.person-fold .pf-cutout { height: 460px; max-width: 100%; object-fit: contain; object-position: center bottom; display: block; margin: 0 auto; filter: drop-shadow(0 12px 30px rgba(21,48,71,.12)); }
+.person-fold .pf-logo { position: absolute; left: 0; bottom: 2rem; background: #fff; border-radius: 999px; padding: .7rem 1.4rem; box-shadow: 0 8px 24px rgba(21,48,71,.12); display: flex; align-items: center; font-weight: 800; color: var(--lagoon); }
+.person-fold .pf-logo img { height: 28px; width: auto; display: block; }
+@media (max-width: 991.98px) {
+  .person-fold .pf-text { padding-bottom: 1.5rem; }
+  .person-fold .pf-cutout { height: 320px; }
+  .person-fold .pf-logo { left: 50%; transform: translateX(-50%); bottom: 1rem; }
+}
+/* Side rail: key takeaways + one CTA, sticky beside the body on desktop */
+.side-rail { position: sticky; top: 100px; }
+.key-takeaways { background: var(--ash); border-radius: 16px; padding: 1.6rem 1.8rem; }
+.key-takeaways h4 { font-weight: 800; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; color: var(--poppy); margin-bottom: 1rem; }
+.key-takeaways ol { padding-left: 1.2rem; margin: 0; }
+.key-takeaways li { margin-bottom: .8rem; font-size: 1rem; line-height: 1.5; }
+.rail-cta { background: var(--lagoon); color: #fff; border-radius: 16px; padding: 1.6rem; margin-top: 1.5rem; }
+.rail-cta .rail-cta-title { color: #fff; font-weight: 800; font-size: 1.35rem; letter-spacing: -.02em; line-height: 1.2; margin-top: .5rem; }
+/* Read next */
+.read-next { border-radius: 20px; background: var(--ash-warm, #F4ECDF); padding: 2rem; display: flex; gap: 2rem; align-items: center; text-decoration: none; color: var(--lagoon); }
+.read-next img { width: 300px; max-width: 40%; border-radius: 12px; }
+.read-next .rn-title { font-weight: 800; font-size: 1.6rem; letter-spacing: -.02em; line-height: 1.2; margin-top: .5rem; }
