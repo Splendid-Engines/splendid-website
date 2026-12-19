@@ -1421,3 +1421,19 @@ hr.section-divider {
 .out-card .why-ic { width: 44px; height: 44px; margin-bottom: 1rem; }
 .out-card h3 { font-weight: 800; font-size: 1.3rem; margin: 0 0 .5rem; color: var(--lagoon); text-transform: none; }
 .out-card p { color: var(--muted); line-height: 1.55; margin: 0; }
+
+/* ---------- Nav: normalized size (about 64px tall on desktop) ---------- */
+.navbar { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+.navbar.scrolled { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+.navbar-brand img { height: 32px; width: 32px; }
+.navbar.scrolled .navbar-brand img { height: 28px; width: 28px; }
+.navbar .nav-link,
+.navbar .dropdown-item { font-size: 0.8125rem; letter-spacing: 0.06em; }
+.navbar .btn-se-primary,
+.navbar .btn-se-outline {
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  padding: 0.5rem 1.125rem;
+  display: inline-block;
+  line-height: 1.4;
+}
