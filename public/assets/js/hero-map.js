@@ -6,13 +6,14 @@
   const svg = map.querySelector('svg');
   const NS = 'http://www.w3.org/2000/svg';
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Placeholder faces (free Pexels stock photos), not real Splendid experts. No names or company logos.
+  // Contributors we have co-created with, each with the brand they are from.
   const voices = [
-    { x: 140, y: 140, img: 'voice-1.jpg' },
-    { x: 440, y: 110, img: 'voice-2.jpg' },
-    { x: 300, y: 285, img: 'voice-3.jpg' },
-    { x: 130, y: 410, img: 'voice-4.jpg' },
-    { x: 470, y: 395, img: 'voice-5.jpg' },
+    { x: 135, y: 120, img: 'freddy.jpg', logo: 'logo-paypal.png', brand: 'PayPal' },
+    { x: 455, y: 100, img: 'ana.jpg', logo: 'logo-spotify.png', brand: 'Spotify' },
+    { x: 300, y: 235, img: 'rick.jpg', logo: 'logo-snap.png', brand: 'Snap' },
+    { x: 110, y: 370, img: 'jonathan.jpg', logo: 'logo-roku.png', brand: 'Roku' },
+    { x: 495, y: 315, img: 'eyal.jpg', logo: 'logo-meta.png', brand: 'Meta' },
+    { x: 515, y: 480, img: 'henry.jpg', logo: 'logo-netflix.png', brand: 'Netflix' },
   ];
   let s = 11;
   const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
@@ -61,7 +62,7 @@
     d.style.setProperty('--d', k);
     d.style.left = (v.x / 6) + '%';
     d.style.top = (v.y / 5.52) + '%';
-    d.innerHTML = `<div class="ph"><img class="face" src="/assets/img/experts/${v.img}" alt=""></div>`;
+    d.innerHTML = `<div class="ph"><img class="face" src="/assets/img/experts/${v.img}" alt=""></div><span class="lg"><img src="/assets/img/${v.logo}" alt="${v.brand}"></span>`;
     map.appendChild(d);
   });
 })();
