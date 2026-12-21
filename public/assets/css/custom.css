@@ -1490,7 +1490,6 @@ hr.section-divider {
 /* ---------- Homepage story: problem stats, by the numbers ---------- */
 .pb-card .why-n { margin-bottom: .6rem; }
 .pb-card .why-src a { color: var(--lagoon); }
-.why-cm + .out-cm { padding-top: 2.5rem; }
 .num-cm { padding-top: 2.5rem; }
 /* Daffodil accent on homepage headlines (same as the hero's "trust") */
 .hl-u { background: linear-gradient(to top, var(--daffodil) 0, var(--daffodil) 34%, transparent 34%); padding: 0 .05em; }
@@ -1504,15 +1503,6 @@ hr.section-divider {
 .pb-people { display: flex; gap: 2px; flex: none; }
 .pb-p { width: 22px; height: 26px; fill: none; stroke: #c9d8e3; stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
 .pb-p.hot { stroke: var(--poppy); }
-/* Outcomes: paired Trust Gap stat */
-.out-card { display: flex; flex-direction: column; }
-.out-stat { padding-top: .25rem; }
-.out-cm:not(.out-top) .out-card > p { margin-bottom: 1.25rem; min-height: 4.65em; }
-.out-n { font-weight: 800; font-size: 2.2rem; line-height: 1; letter-spacing: -0.03em; color: var(--poppy) !important; margin: 0 0 .6rem !important; }
-.out-bar { height: 8px; border-radius: 4px; background: #fff; margin-bottom: .75rem; }
-.out-bar i { display: block; height: 100%; width: var(--w); border-radius: 4px; background: var(--poppy); }
-.out-line { color: var(--lagoon) !important; font-weight: 600; margin: 0 0 .5rem !important; line-height: 1.45; }
-.out-card .why-src { font-size: .8rem; color: var(--muted); margin: 0 !important; }
 /* Growth loop stages (icons from the intro deck) */
 .loop-top { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; }
 .loop-ic { width: 44px; height: 44px; border-radius: 50%; background: var(--lagoon); display: inline-flex; align-items: center; justify-content: center; flex: none; }
