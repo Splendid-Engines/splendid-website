@@ -53,6 +53,7 @@ body{font-family:Mulish,sans-serif;background:#ddd}
 .e .t{font-size:84px;margin-top:30px;max-width:980px}
 .e .brand{left:80px;bottom:60px}
 .e .by{position:absolute;right:80px;bottom:62px;font-size:24px;color:var(--muted);font-weight:600}
+.pg .t{font-size:84px}.pg .ps{font-size:28px;color:var(--muted);margin-top:22px;max-width:900px;line-height:1.35}.sq.pg .t{font-size:96px}
 .e .dots{position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;border:40px solid rgba(219,73,55,.12)}
 /* report */
 .r .txt{position:absolute;left:80px;top:80px;width:480px}
@@ -108,22 +109,29 @@ susan:['Content is just to connect <span class="hl">people</span>.','Susan Arend
 lomit:['Seven out of 10 times a person doesn&rsquo;t even <span class="hl">exist</span>.','Lomit Patel','Growth leader and author of Lean AI','<b style="font-size:28px;letter-spacing:-.01em">Lomit Patel <span style="color:var(--poppy)">Growth</span></b>']};
 const CUT={ian:'/assets/img/people/ian-koff-cutout.webp',susan:'/assets/img/people/susan-arendt-cutout.webp',lomit:'/assets/img/people/lomit-patel-cutout.webp'};
 const PH=p.get('ph')||'ian';let [Q,NM,RL,LG]=PEOPLE[PH]||['','','',''];let CUTSRC=p.get('cut')||CUT[PH];
-if(p.get('q'))Q=p.get('q');if(p.get('nm'))NM=p.get('nm');if(p.get('rl'))RL=p.get('rl');
+const esc=v=>v.replace(/[<>]/g,'');const hl=v=>esc(v).replace(/\*(.+?)\*/g,'<span class="hl">$1</span>');
+const ET=p.get('t')?hl(p.get('t')):'Marketers: stop personalizing and get <span class="hl">personal</span>.';
+const EB=p.get('eb')?esc(p.get('eb')):'Essay',IC=(p.get('ic')||'file').replace(/[^a-z0-9-]/g,''),BW=p.get('bw')?hl(p.get('bw')):'get <span class="hl">personal</span>.',BY=p.get('by')!==null?esc(p.get('by')||''):'Evan Fradley-Pereira';
+const RT=p.get('t')?hl(p.get('t')):'The B2B trust gap.',RN=p.get('n')?hl(p.get('n')).replace(/([+%])$/,'<span>$1</span>'):'400<span>+</span>',RL2=p.get('nl')?esc(p.get('nl')):'senior B2B buyers on why vendor marketing is losing the trust war',RB=p.get('bl')?esc(p.get('bl')):'senior B2B buyers',PS=p.get('s')?esc(p.get('s')):'';
+if(p.get('q'))Q=hl(p.get('q'));if(p.get('nm'))NM=p.get('nm');if(p.get('rl'))RL=p.get('rl');
 if(p.get('logo'))LG=`<img src="${p.get('logo')}" alt="">`;else if(p.get('logotext'))LG=`<b style="font-size:28px">${p.get('logotext')}</b>`;
 const T={
 community:`<div class="art c ${f}"><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/relationship.svg" alt="">Community &middot; Interview</div><div class="h q${Q.length>45?" lg":""}"><span class="qo">&ldquo;</span>${Q}<span class="qo">&rdquo;</span></div></div>
 <div class="who"><b>${NM}</b>${RL}</div><img class="sil" src="${CUTSRC}" alt=""><div class="brand logo-them">${LG}</div></div>`,
-essay:`<div class="art e ${f}"><div class="dots"></div><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg" alt="">Essay</div><div class="h t">Marketers: stop personalizing and get <span class="hl">personal</span>.</div></div>
-<div class="brand">${mark}</div><div class="byl"><span>By</span> Evan Fradley-Pereira</div></div>`,
-report:`<div class="art r dark ${f}"><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/signal.svg" alt="">Flagship report</div><div class="h t">The B2B trust gap.</div></div>
-<div class="num"><div class="n">400<span>+</span></div><div class="l">senior B2B buyers on why vendor marketing is losing the trust war</div></div>
+essay:`<div class="art e ${f}"><div class="dots"></div><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/${IC}.svg" alt="">${EB}</div><div class="h t">${ET}</div></div>
+<div class="brand">${mark}</div>${BY?`<div class="byl"><span>By</span> ${BY}</div>`:''}</div>`,
+page:`<div class="art e pg ${f}"><div class="dots"></div><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/${IC}.svg" alt="">${EB}</div><div class="h t">${ET}</div>${PS?`<div class="ps">${PS}</div>`:''}</div>
+<div class="brand">${mark}</div></div>`,
+report:`<div class="art r dark ${f}"><div class="txt"><div class="eb"><img class="ebi" src="/our-brand/splendid-visual-brand/icons/v2/poppy/${p.get('ic')?IC:'signal'}.svg" alt="">${p.get('eb')?EB:'Flagship report'}</div><div class="h t">${RT}</div></div>
+<div class="num"><div class="n">${RN}</div><div class="l">${RL2}</div></div>
 <div class="brand">${mark.replace('favicon-splendid','favicon-splendid')}</div></div>`};
 
 const rings=[300,520,740,960,1180].map(r=>`<div class="ring" style="width:${r}px;height:${r}px;left:${800-r/2}px;top:${450-r/2}px"></div>`).join('');
 T['community-blog']=`<div class="art bl bc">${rings}<img class="bsil" src="${CUTSRC}" alt=""><div class="chip">${LG}</div></div>`;
-T['essay-blog']=`<div class="art bl be"><img class="ic" src="/our-brand/splendid-visual-brand/icons/v2/poppy/file.svg"><div class="w">get <span class="hl">personal</span>.</div><div class="byl" style="position:absolute;right:80px;bottom:60px;font-size:34px;font-weight:700;color:var(--lagoon)"><span style="color:var(--poppy)">By</span> Evan Fradley-Pereira</div></div>`;
-T['report-blog']=`<div class="art bl br"><div class="n">400<span>+</span></div><div class="l">senior B2B buyers</div></div>`;
+T['essay-blog']=`<div class="art bl be"><img class="ic" src="/our-brand/splendid-visual-brand/icons/v2/poppy/${IC}.svg"><div class="w">${BW}</div>${BY?`<div class="byl" style="position:absolute;right:80px;bottom:60px;font-size:34px;font-weight:700;color:var(--lagoon)"><span style="color:var(--poppy)">By</span> ${BY}</div>`:''}</div>`;
+T['report-blog']=`<div class="art bl br"><div class="n">${RN}</div><div class="l">${RB}</div></div>`;
 document.getElementById('root').innerHTML=T[f=='bl'?k+'-blog':k];
+const tt=document.querySelector('.e .t');if(tt&&f=='og'){let fs=parseFloat(getComputedStyle(tt).fontSize);const box=tt.closest('.art');while(fs>44&&tt.getBoundingClientRect().bottom>box.getBoundingClientRect().bottom-130){fs-=4;tt.style.fontSize=fs+'px'}}
 if(p.get('g')){document.querySelector('.art').insertAdjacentHTML('beforeend',`<div class="guides"><div style="left:60px;right:60px;top:45px;bottom:45px;border-color:#2bb673"></div><span style="left:64px;top:49px;background:#2bb673">Safe zone 1080x540: all text and logos</span><div style="left:0;right:0;top:15px;bottom:15px;border-color:#377BDB"></div><span style="right:64px;bottom:19px;background:#377BDB">X 2:1 crop</span><div style="left:285px;right:285px;top:0;bottom:0;border-color:#DB4937"></div><span style="left:289px;bottom:4px;background:#DB4937">Square thumbnail (center)</span></div>`)}
 </script><script src="https://static.claydar.com/init.v1.js?id=cWRsely5TB"></script>
 </body></html>

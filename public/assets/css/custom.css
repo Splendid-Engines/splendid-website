@@ -1507,7 +1507,7 @@ hr.section-divider {
 /* Outcomes: paired Trust Gap stat */
 .out-card { display: flex; flex-direction: column; }
 .out-stat { padding-top: .25rem; }
-.out-card > p { margin-bottom: 1.25rem; min-height: 4.65em; }
+.out-cm:not(.out-top) .out-card > p { margin-bottom: 1.25rem; min-height: 4.65em; }
 .out-n { font-weight: 800; font-size: 2.2rem; line-height: 1; letter-spacing: -0.03em; color: var(--poppy) !important; margin: 0 0 .6rem !important; }
 .out-bar { height: 8px; border-radius: 4px; background: #fff; margin-bottom: .75rem; }
 .out-bar i { display: block; height: 100%; width: var(--w); border-radius: 4px; background: var(--poppy); }
@@ -1518,3 +1518,15 @@ hr.section-divider {
 .loop-ic { width: 44px; height: 44px; border-radius: 50%; background: var(--lagoon); display: inline-flex; align-items: center; justify-content: center; flex: none; }
 .loop-ic img, .loop-ic svg { width: 22px; height: 22px; }
 .loop-n { font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+/* Hero faces carry their brand chip; outcomes sit where the logo strip was */
+.mm-voice { width: 15%; }
+.mm-voice .lg { padding: .3rem .6rem; box-shadow: 0 4px 12px rgba(21,48,71,.16); }
+.mm-voice .lg img { height: 17px; max-width: 84px; object-fit: contain; }
+.out-top { padding-top: 2rem; padding-bottom: 1rem; }
+.out-top .out-card h3 { font-size: 1.2rem; }
+/* Brand logo sits clear under the face, no pill (Evan, Dec 19) */
+.mm-voice .lg { background: none; border: 0; box-shadow: none; padding: 0; margin-top: .85rem; }
+.mm-voice .lg img { height: 18px; max-width: 88px; filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff); }
+/* Outcome icons without the tile frame (Evan, Dec 21) */
+.out-top .out-card .why-ic { background: none; width: auto; height: auto; justify-content: flex-start; }
+.out-top .out-card .why-ic svg { width: 32px; height: 32px; }
