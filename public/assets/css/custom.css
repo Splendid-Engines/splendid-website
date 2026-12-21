@@ -1487,6 +1487,27 @@ hr.section-divider {
 .read-next .rn-title { font-weight: 800; font-size: 1.6rem; letter-spacing: -.02em; line-height: 1.2; margin-top: .5rem; }
 .why-head .hl-u { background: linear-gradient(to top, var(--daffodil) 0, var(--daffodil) 34%, transparent 34%); padding: 0 .05em; }
 
+/* ---------- Homepage story: problem stats, by the numbers ---------- */
+.pb-card .why-n { margin-bottom: .6rem; }
+.pb-card .why-src a { color: var(--lagoon); }
+.num-cm { padding-top: 2.5rem; }
+/* Daffodil accent on homepage headlines (same as the hero's "trust") */
+.hl-u { background: linear-gradient(to top, var(--daffodil) 0, var(--daffodil) 34%, transparent 34%); padding: 0 .05em; }
+/* Why stats: visuals */
+.pb-top { display: flex; align-items: center; gap: .9rem; margin-bottom: .9rem; }
+.pb-top .why-n { margin: 0 !important; }
+.pb-ring { width: 52px; height: 52px; flex: none; }
+.pb-ring circle { fill: none; stroke-width: 4.5; }
+.pb-ring .bg { stroke: #dfe6ec; }
+.pb-ring .fg { stroke: var(--poppy); }
+.pb-people { display: flex; gap: 2px; flex: none; }
+.pb-p { width: 22px; height: 26px; fill: none; stroke: #c9d8e3; stroke-width: 2.5; stroke-linecap: square; stroke-linejoin: miter; }
+.pb-p.hot { stroke: var(--poppy); }
+/* Growth loop stages (icons from the intro deck) */
+.loop-top { display: flex; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.loop-ic { width: 44px; height: 44px; border-radius: 50%; background: var(--lagoon); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.loop-ic img, .loop-ic svg { width: 22px; height: 22px; }
+.loop-n { font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 /* Hero faces carry their brand chip; outcomes sit where the logo strip was */
 .mm-voice { width: 15%; }
 .mm-voice .lg { padding: .3rem .6rem; box-shadow: 0 4px 12px rgba(21,48,71,.16); }
