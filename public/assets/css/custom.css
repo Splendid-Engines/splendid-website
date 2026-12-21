@@ -1496,3 +1496,6 @@ hr.section-divider {
 /* Brand logo sits clear under the face, no pill (Evan, Dec 19) */
 .mm-voice .lg { background: none; border: 0; box-shadow: none; padding: 0; margin-top: .85rem; }
 .mm-voice .lg img { height: 18px; max-width: 88px; filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff); }
+/* Outcome icons without the tile frame (Evan, Dec 21) */
+.out-top .out-card .why-ic { background: none; width: auto; height: auto; justify-content: flex-start; }
+.out-top .out-card .why-ic svg { width: 32px; height: 32px; }
