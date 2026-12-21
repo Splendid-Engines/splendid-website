@@ -1486,3 +1486,16 @@ hr.section-divider {
 .read-next img { width: 300px; max-width: 40%; border-radius: 12px; }
 .read-next .rn-title { font-weight: 800; font-size: 1.6rem; letter-spacing: -.02em; line-height: 1.2; margin-top: .5rem; }
 .why-head .hl-u { background: linear-gradient(to top, var(--daffodil) 0, var(--daffodil) 34%, transparent 34%); padding: 0 .05em; }
+
+/* Hero faces carry their brand chip; outcomes sit where the logo strip was */
+.mm-voice { width: 15%; }
+.mm-voice .lg { padding: .3rem .6rem; box-shadow: 0 4px 12px rgba(21,48,71,.16); }
+.mm-voice .lg img { height: 17px; max-width: 84px; object-fit: contain; }
+.out-top { padding-top: 2rem; padding-bottom: 1rem; }
+.out-top .out-card h3 { font-size: 1.2rem; }
+/* Brand logo sits clear under the face, no pill (Evan, Dec 19) */
+.mm-voice .lg { background: none; border: 0; box-shadow: none; padding: 0; margin-top: .85rem; }
+.mm-voice .lg img { height: 18px; max-width: 88px; filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff); }
+/* Outcome icons without the tile frame (Evan, Dec 21) */
+.out-top .out-card .why-ic { background: none; width: auto; height: auto; justify-content: flex-start; }
+.out-top .out-card .why-ic svg { width: 32px; height: 32px; }
